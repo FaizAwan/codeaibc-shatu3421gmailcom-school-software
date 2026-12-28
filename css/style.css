@@ -1,0 +1,195 @@
+:root {
+    --color-primary: #0066cc;
+    --color-primary-dark: #004c99;
+    --color-bg: #f5faff;
+    --color-surface: #ffffff;
+    --color-text: #212529;
+    --color-muted: #6c757d;
+    --radius: 6px;
+    --shadow: 0 2px 6px rgba(0,0,0,0.1);
+    --font-base: 'Roboto', sans-serif;
+    --font-heading: 'Merriweather', serif;
+    --spacing: 1rem;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    font-family: var(--font-base);
+    background: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.5;
+}
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+a:hover,
+a:focus-visible {
+    text-decoration: underline;
+}
+button {
+    font: inherit;
+    cursor: pointer;
+}
+ul { list-style: none; margin:0; padding:0; }
+
+.app-header {
+    background: var(--color-primary);
+    color: #fff;
+    padding: var(--spacing);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.app-title {
+    margin:0;
+    font-family: var(--font-heading);
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+.app-nav ul {
+    display: flex;
+    gap: var(--spacing);
+}
+.app-nav a,
+.app-nav button {
+    color: #fff;
+    background: transparent;
+    border: none;
+    padding: .4rem .6rem;
+    border-radius: var(--radius);
+}
+.app-nav a:hover,
+.app-nav a:focus-visible,
+.app-nav button:hover,
+.app-nav button:focus-visible {
+    background: var(--color-primary-dark);
+}
+.app-nav .logout {
+    font-weight: bold;
+}
+.app-footer {
+    text-align: center;
+    padding: var(--spacing);
+    font-size: .85rem;
+    color: var(--color-muted);
+}
+
+/* Layout */
+#app {
+    padding: var(--spacing);
+}
+
+/* Login */
+.login-card {
+    max-width: 380px;
+    margin: 4rem auto;
+    background: var(--color-surface);
+    padding: calc(var(--spacing) * 1.5);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.login-card h2 {
+    margin-top:0;
+    font-family: var(--font-heading);
+    text-align: center;
+}
+.login-card label {
+    display: block;
+    margin-top: var(--spacing);
+    font-size: .9rem;
+    color: var(--color-muted);
+}
+.login-card input {
+    width: 100%;
+    padding: .5rem;
+    margin-top: .3rem;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+.login-card button {
+    width: 100%;
+    margin-top: var(--spacing);
+    background: var(--color-primary);
+    color: #fff;
+    border: none;
+    padding: .6rem;
+    border-radius: var(--radius);
+}
+.login-card button:hover,
+.login-card button:focus-visible {
+    background: var(--color-primary-dark);
+}
+.demo-credentials {
+    margin-top: var(--spacing);
+    font-size: .85rem;
+    background:#e9f5ff;
+    padding:.8rem;
+    border-radius: var(--radius);
+}
+
+/* Tables */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: var(--spacing);
+}
+.table th,
+.table td {
+    border: 1px solid #dee2e6;
+    padding: .5rem;
+    text-align: left;
+    overflow-wrap: break-word;
+    min-width:0;
+}
+.table th {
+    background: var(--color-primary);
+    color:#fff;
+}
+
+/* Forms */
+.form-group {
+    margin-top: var(--spacing);
+}
+.form-group label {
+    display:block;
+    font-size:.9rem;
+    color:var(--color-muted);
+}
+.form-group input,
+.form-group select {
+    width:100%;
+    padding:.4rem;
+    border:1px solid #ccc;
+    border-radius:var(--radius);
+}
+
+/* Buttons */
+.btn {
+    display:inline-block;
+    background:var(--color-primary);
+    color:#fff;
+    padding:.4rem .8rem;
+    border:none;
+    border-radius:var(--radius);
+    margin-top:var(--spacing);
+}
+.btn:hover,
+.btn:focus-visible {
+    background:var(--color-primary-dark);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .app-nav ul {
+        flex-direction: column;
+        gap: .5rem;
+    }
+}

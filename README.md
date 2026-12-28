@@ -1,2 +1,5 @@
-# codeaibc-shatu3421gmailcom-school-software
-school software by Anas Ali
+# school software
+
+Built by **Anas Ali** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/shatu3421gmailcom/school-software/
